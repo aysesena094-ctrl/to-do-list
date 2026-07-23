@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e6e6fa; /* Lila Arka Plan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.todo-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(147, 112, 219, 0.2);
+    width: 100%;
+    max-width: 420px;
+}
+
+h1 {
+    color: #4b0082;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-style: italic; /* İtalik Başlık */
+    letter-spacing: 1px;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #dcd0ff;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #8a2be2;
+}
+
+button#ekleBtn {
+    padding: 12px 18px;
+    background-color: #8a2be2; /* Lila ile uyumlu mor Add butonu */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button#ekleBtn:hover {
+    background-color: #7b1fa2;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: #f8f6ff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    transition: background-color 0.2s;
+    border-left: 4px solid #8a2be2;
+}
+
+/* Yuvarlak Tik Kutusu Alanı */
+.gorev-sol {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    cursor: pointer;
+}
+
+.yuvarlak-tik {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #bbb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+/* Görev Tamamlandığında Yuvarlağın İçi Dolan Kısım */
+.tamamlandi .yuvarlak-tik {
+    background-color: #8a2be2;
+    border-color: #8a2be2;
+}
+
+.tamamlandi .yuvarlak-tik::after {
+    content: '✓';
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.tamamlandi span.metin {
+    text-decoration: line-through;
+    color: #999;
+}
+
+li button.sil-btn {
+    background-color: #ff5252;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+li button.sil-btn:hover {
+    background-color: #e04848;
+}
